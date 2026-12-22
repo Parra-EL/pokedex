@@ -1,0 +1,28 @@
+/*Cuerpo de toda la pagina*/
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+/*CUERPO DE SOLO EL RESULTADO DEL POKEMON*/
+.tarjeta {
+  max-width: 350px; /*Largo que tendra la caja*/
+  margin: 20px auto; /* MARGEN tomara 20px hacia abajo de margen y centrara en automatico */
+  padding: 20px; /*Largo que tendra el texto*/
+  background-color: white; /*Color que tendra la caja*/
+  border-radius: 16px; /*El redonde de los bordes de la caja*/
+  box-shadow: 0 20px 12px rgba(0, 0, 0, 0.15); /*Sombreado de bajo de la caja*/
+}
+
+/*Tamaño de la imagen que se imprime*/
+.tarjeta img {
+  width: 200px;
+}
+
+/*Texto de la tarjeta que se imprime */
+.tarjeta h2 {
+  text-transform: capitalize;
+}
+
+/**/
